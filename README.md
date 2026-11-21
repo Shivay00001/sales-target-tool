@@ -1,5 +1,7 @@
 # Sales Target Tool
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Set monthly / quarterly sales targets (overall or per product), enter actuals -> % achieved and the gap.
 
 ## Run
